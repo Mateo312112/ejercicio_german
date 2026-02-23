@@ -1,0 +1,19 @@
+{
+  "name": "posts-fast",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.x",
+    "ts-node-dev": "^2.x",
+    "@types/node": "^20.x"
+  }
+}

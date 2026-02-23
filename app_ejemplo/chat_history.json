@@ -1,0 +1,66 @@
+[
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "Hola Gemini, ¿puedes saludarme?"
+      }
+    ]
+  },
+  {
+    "parts": [
+      {
+        "text": "¡Hola! Claro que sí. ¡Espero que tengas un excelente día! 😊"
+      }
+    ],
+    "role": "model"
+  },
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "Hola Gemini, ¿puedes saludarme?"
+      }
+    ]
+  },
+  {
+    "role": "model",
+    "parts": [
+      {
+        "text": "¡Hola! Claro que sí. ¡Espero que tengas un excelente día! 😊"
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "Hola Gemini, me dices cuantos estados hay en colombia"
+      }
+    ]
+  },
+  {
+    "parts": [
+      {
+        "text": "¡Hola!\n\nEn Colombia, la división política no se organiza en \"estados\" como en algunos países federales (por ejemplo, México, Estados Unidos o Brasil).\n\nEn su lugar, Colombia está dividida en **departamentos**.\n\nActualmente, hay **32 departamentos** en Colombia. Además, está el **Distrito Capital de Bogotá**, que tiene un estatus especial y no es un departamento en sí mismo, pero es la capital del país.\n\nAsí que, si te refieres a las principales divisiones administrativas, son **32 departamentos** y el Distrito Capital."
+      }
+    ],
+    "role": "model"
+  },
+  {
+    "role": "user",
+    "parts": [
+      {
+        "text": "Hola Gemini, me dices cuantos estados hay en colombia"
+      }
+    ]
+  },
+  {
+    "role": "model",
+    "parts": [
+      {
+        "text": "¡Hola!\n\nEn Colombia, la división política no se organiza en \"estados\" como en algunos países federales (por ejemplo, México, Estados Unidos o Brasil).\n\nEn su lugar, Colombia está dividida en **departamentos**.\n\nActualmente, hay **32 departamentos** en Colombia. Además, está el **Distrito Capital de Bogotá**, que tiene un estatus especial y no es un departamento en sí mismo, pero es la capital del país.\n\nAsí que, si te refieres a las principales divisiones administrativas, son **32 departamentos** y el Distrito Capital."
+      }
+    ]
+  }
+]
